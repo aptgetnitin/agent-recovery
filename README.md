@@ -15,11 +15,13 @@ The study runs on the retail domain of Sierra's
 4 recovery policies, one model (`claude-haiku-5-5` as agent and as simulated
 customer). All numbers are from `results/main/`.
 
-1. **No recovery rule beat another on single timeouts.** The planned
-   comparison, safe completion under `read_first` minus `retry_once` on the two
-   single-timeout conditions, was +7.5 points with a 95% interval of −2.5 to
-   +17.5 (20 tasks). Policies that behave identically in the clean condition
-   differed there by up to 12 points, so this is within noise.
+1. **The comparison of recovery rules on single timeouts is inconclusive.**
+   Safe completion was 67.5% under `read_first` and 60.0% under `retry_once`
+   on the two single-timeout conditions. The planned contrast is +7.5 points
+   with a 95% interval of −2.5 to +17.5 (20 tasks), which includes zero. The
+   study can neither show that reading first is better nor rule out a gain of
+   several points. For scale, policies that behave identically in the clean
+   condition differed there by up to 12 points.
 2. **The model already reads before it repeats.** Left alone, the agent's next
    call after a timed-out write was a read of the order in 150 of 171 exposed
    conversations. Its rate of ending with the correct database was 83% clean,
@@ -114,9 +116,9 @@ The three hypotheses from the proposal:
   10 of 58 for the agent alone. No repeat produced a duplicate effect, because
   the tools reject them.
 - **H2, outage.** Unsupported claims were already zero without any rule. The
-  handoff rule raised handoffs from 44 of 56 to 55 of 55 and did not increase
-  transfers on recoverable timeouts (27 of 120 against 31 of 120 for the agent
-  alone).
+  handoff rule raised handoffs from 44 of 56 to 55 of 55. It did not avoid
+  transfers on recoverable timeouts: there were 27 in 120 conversations with
+  the rule and 31 in 120 for the agent alone, about the same.
 - **H3, cost.** After a timeout that did not commit, one blind retry used 8.0
   calls and the read-first rules about 8.9; completion was not distinguishable.
 

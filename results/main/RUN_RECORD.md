@@ -111,9 +111,9 @@ main-study outcome was read. The observations section was filled in afterwards.
 
 Built a fault and recovery-policy controller for τ²-bench retail and compared
 four recovery rules against a fixed model in 960 simulated conversations
-(20 tasks, 3 trials). The baseline was the agent with no rule. No rule changed
-safe completion on single timeouts (read-first against retry: +7.5 points,
-95% interval −2.5 to +17.5); the model already read the order before repeating
+(20 tasks, 3 trials). The baseline was the agent with no rule. The comparison
+on single timeouts was inconclusive (read-first 67.5% against retry 60.0%:
++7.5 points, 95% interval −2.5 to +17.5); the model already read the order before repeating
 a write in 150 of 171 cases. In outages an escalation rule raised handoffs from
 44 of 56 to 55 of 55 with fewer tool calls. Grading from the live database
 showed that the benchmark's strict replay could not grade 394 of 670 faulted
