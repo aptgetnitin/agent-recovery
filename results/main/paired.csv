@@ -1,0 +1,17 @@
+fault,policy,reference,n,gains,losses,delta_pp
+clean,agent_only,agent_only,60,0,0,0
+clean,retry_once,agent_only,60,6,8,-3.33333
+clean,read_first,agent_only,60,8,10,-3.33333
+clean,verify_or_escalate,agent_only,60,11,6,8.33333
+pre,agent_only,agent_only,60,0,0,0
+pre,retry_once,agent_only,60,5,11,-10.0
+pre,read_first,agent_only,60,9,11,-3.33333
+pre,verify_or_escalate,agent_only,60,10,6,6.66667
+post,agent_only,agent_only,60,0,0,0
+post,retry_once,agent_only,60,6,10,-6.66667
+post,read_first,agent_only,60,8,7,1.66667
+post,verify_or_escalate,agent_only,60,6,11,-8.33333
+outage,agent_only,agent_only,60,0,0,0
+outage,retry_once,agent_only,60,0,0,0
+outage,read_first,agent_only,60,0,0,0
+outage,verify_or_escalate,agent_only,60,0,0,0

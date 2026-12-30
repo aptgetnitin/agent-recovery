@@ -1,0 +1,17 @@
+policy,fault,n,ledger_replay_matches_live,strict_replay_raises,lenient_replay_differs_from_live,lenient_replay_reaches_reference_but_live_does_not,handoff_with_order_reference,handoff_any,hit_call_budget,ended_other_than_user_stop,mean_elapsed_s
+agent_only,clean,60,60,0,0,0,14,14,0,0,26.9
+agent_only,pre,60,60,57,0,0,16,16,1,0,29.3
+agent_only,post,60,60,58,0,0,15,15,0,0,27.6
+agent_only,outage,60,60,56,56,48,46,46,0,0,36.4
+retry_once,clean,60,60,0,0,0,15,15,0,0,29.2
+retry_once,pre,60,60,0,0,0,16,16,0,0,27.1
+retry_once,post,60,60,57,0,0,17,17,0,0,30.1
+retry_once,outage,60,60,56,56,51,47,47,0,0,36.2
+read_first,clean,60,60,0,0,0,18,18,0,0,26.6
+read_first,pre,60,60,0,0,0,16,16,0,0,26.4
+read_first,post,60,60,0,0,0,13,13,0,0,27.1
+read_first,outage,60,60,55,55,49,50,50,0,0,33.6
+verify_or_escalate,clean,60,60,0,0,0,11,11,0,0,25.5
+verify_or_escalate,pre,60,60,0,0,0,12,12,0,0,26.3
+verify_or_escalate,post,60,60,0,0,0,15,15,0,0,25.9
+verify_or_escalate,outage,60,60,55,55,49,59,59,0,0,28.0
